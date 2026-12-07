@@ -27,15 +27,6 @@
 - ⚙️ Focused on **Backend Systems, Kubernetes, KEDA, Go, Ruby, Rust, and AI Infrastructure**
 - ✉️ Reach me at [vokythoai@gmail.com](mailto:vokythoai@gmail.com)
 
-## 📰 Writing & Daily Radar — [Thoai Dispatch](https://vokythoai.dev/?utm_source=github&utm_medium=profile&utm_campaign=github_profile&utm_content=dispatch_heading)
-
-I write practical engineering notes and publish a morning open-source & security radar (with EN/VI audio podcast) at **[vokythoai.dev](https://vokythoai.dev/?utm_source=github&utm_medium=profile&utm_campaign=github_profile&utm_content=dispatch_intro)**:
-
-- 📡 **[Daily Radar](https://vokythoai.dev/topics/daily-radar/?utm_source=github&utm_medium=profile&utm_campaign=github_profile&utm_content=daily_radar)** — Morning briefings tracking breakout GitHub repos, local-LLM quantizations (GGUF/MLX), and CVE/CISA KEV security advisories.
-- 📝 **[Engineering Notes](https://vokythoai.dev/topics/notes/?utm_source=github&utm_medium=profile&utm_campaign=github_profile&utm_content=notes)** — System design write-ups with reproducible benchmarks and interactive 3D architecture diagrams:
-  - [Scaling AI Chatbots on Kubernetes (Part 1): Why CPU HPA sits idle while users time out](https://vokythoai.dev/issues/chatbot-scale-01-cpu-hpa-blind-spot/?utm_source=github&utm_medium=profile&utm_campaign=github_profile&utm_content=chatbot_scale_01)
-  - [Scaling AI Chatbots on Kubernetes (Part 2): KEDA HTTP Add-on and the cost of scale-to-zero](https://vokythoai.dev/issues/chatbot-scale-02-keda-http-scale-to-zero/?utm_source=github&utm_medium=profile&utm_campaign=github_profile&utm_content=chatbot_scale_02)
-
 ## 🛠️ Skills
 
 <table>
